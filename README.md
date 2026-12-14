@@ -1,6 +1,6 @@
 # Hey there! 👋
 
-I'm **Ahmed Ehab**, a Front-end Developer based in Egypt, currently working at **Other Logic Company**.
+I'm **Ahmed Ehab**, a Software Engineer based in Egypt, currently working at **Other Logic Company**.
 
 I design and build interactive web experiences with a focus on clean code and performance. 
 If a design challenge pops up, chances are I'll build it and ship it.
